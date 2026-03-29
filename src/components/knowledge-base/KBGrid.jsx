@@ -16,7 +16,7 @@ export default function KBGrid({ items, onDelete, onCardClick, onEdit }) {
   }
 
   return (
-    <div className="grid grid-cols-3 gap-4">
+    <div className="grid grid-cols-3 gap-3 border rounded-lg p-3">
       {items.map((item) => (
         <KBCard
           key={item.id}

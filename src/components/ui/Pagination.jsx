@@ -11,7 +11,7 @@ function PagBtn({ name, onClick, disabled }) {
     <button
       onClick={onClick}
       disabled={disabled}
-      className="w-7 h-7 flex items-center justify-center border border-gray-200 rounded-md text-gray-500 hover:bg-gray-50 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+      className="w-7 h-7 flex items-center justify-center border border-gray-400 rounded-md text-gray-600 hover:bg-gray-50 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
     >
       <Icon name={name} size={12} />
     </button>
@@ -30,7 +30,7 @@ export default function Pagination({
   totalRows,
 }) {
   return (
-    <div className="flex items-center justify-between px-7 py-3 border-t border-gray-200 bg-white text-[12.5px] text-gray-500 shrink-0">
+    <div className="flex items-center justify-between px-7 py-3 border-t border-gray-200 bg-white text-[12.5px] font-semibold text-gray-900 shrink-0">
       <span>{totalRows} rows</span>
 
       <div className="flex items-center gap-2">
@@ -47,11 +47,11 @@ export default function Pagination({
       </div>
 
       <div className="flex items-center gap-1">
-        <PagBtn name="chevFirst" onClick={() => onPageChange(1)}           disabled={currentPage === 1} />
-        <PagBtn name="chevLeft"  onClick={() => onPageChange(currentPage - 1)} disabled={currentPage === 1} />
+        <PagBtn name="chevFirst" onClick={() => onPageChange(1)} disabled={currentPage === 1} />
+        <PagBtn name="chevLeft" onClick={() => onPageChange(currentPage - 1)} disabled={currentPage === 1} />
         <span className="mx-2">page {currentPage} of {totalPages}</span>
         <PagBtn name="chevRight" onClick={() => onPageChange(currentPage + 1)} disabled={currentPage === totalPages} />
-        <PagBtn name="chevLast"  onClick={() => onPageChange(totalPages)}   disabled={currentPage === totalPages} />
+        <PagBtn name="chevLast" onClick={() => onPageChange(totalPages)} disabled={currentPage === totalPages} />
       </div>
     </div>
   );

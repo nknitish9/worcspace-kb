@@ -13,7 +13,7 @@ export default function Header() {
       </div>
 
       {/* Workspace pill */}
-      <button className="flex items-center gap-1.5 bg-white/10 hover:bg-white/15 border border-white/15 rounded-md px-2.5 py-1 text-indigo-200 text-[13px] font-medium transition-colors ml-1">
+      <button className="flex items-center gap-1.5 bg-white/10 hover:bg-white/15 border border-white/15 rounded-full px-2.5 py-1 text-indigo-200 text-[13px] font-medium transition-colors ml-1">
         Worcspace 1
         <Icon name="chevDown" size={13} />
       </button>

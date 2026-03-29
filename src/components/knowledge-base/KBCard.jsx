@@ -23,7 +23,7 @@ export default function KBCard({ title, description, createdOn, onDelete, onEdit
 
   return (
     <div
-      className="bg-white border border-gray-200 rounded-xl p-[18px] flex flex-col min-h-[160px] cursor-pointer transition-all duration-200 hover:shadow-md hover:border-indigo-200 group"
+      className="bg-white border border-gray-200 rounded-xl p-[18px] flex flex-col min-h-[220px] cursor-pointer transition-all duration-200 hover:shadow-md hover:border-indigo-200 group"
       onClick={onClick}
     >
       {/* Card Header */}
