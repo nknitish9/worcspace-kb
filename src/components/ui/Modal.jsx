@@ -25,26 +25,28 @@ export default function Modal({ isOpen, onClose, title, subtitle, children }) {
       role="dialog"
       aria-label={title}
     >
-      <div className="w-[460px] bg-white flex flex-col p-7 overflow-y-auto animate-slide-in shadow-2xl">
+      <div className="w-[460px] bg-white flex flex-col overflow-y-auto animate-slide-in shadow-2xl rounded-l-md">
         {/* Header */}
-        <div className="flex justify-between items-start mb-1">
-          <div>
-            <h2 className="text-base font-bold text-gray-900">{title}</h2>
+        <div className="border-b border-gray-200 shrink-0">
+          <div className="px-7 pt-7 pb-4">
+            <div className="flex justify-between items-start mb-1">
+              <h2 className="text-base font-bold text-gray-900">{title}</h2>
+              <button
+                onClick={onClose}
+                className="p-1 -mr-2 -mt-1 rounded-md text-gray-400 hover:text-gray-700 hover:bg-gray-100 transition-colors"
+                aria-label="Close"
+              >
+                <Icon name="close" size={18} />
+              </button>
+            </div>
+            {subtitle && (
+              <p className="text-[12.5px] text-gray-500 pt-0.5">{subtitle}</p>
+            )}
           </div>
-          <button
-            onClick={onClose}
-            className="p-1 rounded-md text-gray-400 hover:text-gray-700 hover:bg-gray-100 transition-colors"
-            aria-label="Close"
-          >
-            <Icon name="close" size={18} />
-          </button>
         </div>
-        {subtitle && (
-          <p className="text-[12.5px] text-gray-500 mb-6">{subtitle}</p>
-        )}
 
         {/* Body */}
-        <div className="flex flex-col flex-1">{children}</div>
+        <div className="flex flex-col flex-1 p-7 pt-6">{children}</div>
       </div>
     </div>
   );
